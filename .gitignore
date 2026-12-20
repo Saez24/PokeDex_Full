@@ -1,0 +1,9 @@
+# Local AI agent and plugin configuration
+AGENTS.md
+CLAUDE.md
+.codex/
+.claude/
+.agents/
+.codex-plugin/
+.claude-plugin/
+.mcp.json
